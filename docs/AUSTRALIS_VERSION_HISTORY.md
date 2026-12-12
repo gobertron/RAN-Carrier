@@ -1,22 +1,19 @@
-> **21 November 2026 — v1.4.0:** migrate installation requirements to R.A.T.S. Keel, retaining the existing public controller interface and stable carrier ID. Verify the installed Keel compatibility library, preserve other loader files, and repair missing verified Keel starter/takeover files transactionally. No Keel binaries are redistributed. The carrier model and controller bytes remain those of v1.3.2. [Release](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.4.0) · [Source/evidence](../updates/v1.4.0/). Loader binding, installation and actual in-game operation are recorded as separate checks.
-
-> **21 November 2026 — v1.3.2:** targeted bridge-window texture-coordinate and material repair after the v1.3.1 in-game retest showed the black strip persisted. Tower geometry, stable platform ID, aircraft configuration and night-lighting controller remain intact. [Release](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.3.2) · [Source/evidence](../updates/v1.3.2/). Runtime visual correction still needs an in-game retest; package and installer results are recorded separately.
-
-> **21 November 2026 — v1.3.1:** split five oversized static batches while retaining all 385,026 triangle faces and dimensions; remove the separate 24-aircraft test class, retain the canonical ID and four sister ships; add intact repeat-install no-op, recovery journal repair and a stable release launcher. [Release](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.3.1) · [Source/evidence](../updates/v1.3.1/). 23 local filesystem regression checks passed; native Windows and live game results must be read separately from the release Actions run.
-
 # RAN / HMAS Australis — development version history
 
-Reconciled **15 November 2026** for *Sea Power: Naval Combat in the Missile Age*.
+**Updated 12 December 2026 · Australia/Sydney**
+
+- **Stable release** — [v1.4.0](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.4.0) uses R.A.T.S. Keel. The stable launcher continues to select this version.
+- **Local trial** — [v1.5.2 R4 Setup 4](../updates/v1.5.2/README.md) targets the slowdown when an Australis carrier enters a mission. The trial has no release tag. Windows installation and in-game FPS remain unverified.
+
+## Original audit
+
+The 15 November 2026 audit covered 297 archived items. At that date, v1.2.9 was the latest documented updater, v0.8.5 was the latest complete implementation found on `feature/australis-2050-concept`, and the audit found no GitHub releases or version tags. The 21 November entries below record the later v1.3.1, v1.3.2 and v1.4.0 releases. Earlier rows retain the evidence available at the time.
 
 This table brings together the saved Australis artifacts, their release/installation notes, relevant source packages and the dedicated GitHub development branch. It includes earlier HMSCS naming, Australis 2030/2050 concepts, four-ship fleet variants and the Windows 11 rebuild. The current display-name preference is **RAN / HMAS Australis**.
 
-**Latest documented delivery: v1.2.9 — Modded Aircraft Selection Fix.** This is an updater, not a self-contained carrier rebuild. **Latest complete carrier-source/build version found in GitHub: v0.8.5**, on `feature/australis-2050-concept`. The v1.2.9 patch source and Windows package are tracked here. Earlier later-version full models/controllers/installers remain catalogued separately from the complete source branch.
-
-The audit found **no GitHub Release objects or version tags**. Version headings below describe development/delivery labels, not newly created tags or releases. No Steam Workshop publication or live game pass is inferred from an archive, preview or successful installer.
-
 Dates are the release-note date where stated, otherwise the earliest saved artifact date converted to **Australia/Sydney**. “By 1 November” means the version was described in the earlier consolidated history; its exact release date was not recovered. Saved metadata can predate later edits/renames and does not by itself establish release order.
 
-Downloads and related lists:
+### Downloads and related lists
 
 - [Version table as CSV](AUSTRALIS_VERSION_HISTORY.csv)
 - [Complete artifact index](AUSTRALIS_ARTIFACT_INDEX.md) and [CSV](AUSTRALIS_ARTIFACT_INDEX.csv)
@@ -92,10 +89,12 @@ Downloads and related lists:
 | [v1.2.7](#version-v1-2-7) — Controller Startup Repair | 2026-11-13 | Diagnosed 'Could not find AnchorChain chainloader' with stale controller timestamps; replaced supported old preloader with verified official AnchorChain 1.2.0 discovery/retry DLL; Backed up/restored preloader and local ship folders as one recovery transaction; retained all-stock catalogue and lighting controller; Included mechanism diagnostic collection for confirming fresh bindings and CIWS6/ICCS/weapon bay behavior. | Cumulative ship updater plus official preloader repair | Archive delivery; matching GitHub build not verified |
 | [v1.2.8](#version-v1-2-8) — In-Game Info Sheet | 2026-11-13 | Wrote ship information sheet to _info.ini Language_en Description and language_en/vessel_names.ini DefaultDescription for the existing class/variants; Documented fictional naval strike/sea control role, configured dimensions/displacement/speed/propulsion, 99 capacity, four catapults/four lifts/three pads, layered defence/sensors and four hull identities; Included matching readable Australis-Info-Sheet.txt and retained lighting, all-stock catalogue, archiving and official preloader repair. | Cumulative ship updater with Mod Manager and encyclopedia descriptions | Archive delivery; matching GitHub build not verified |
 | [v1.2.9](#version-v1-2-9) — Modded Aircraft Selection Fix | 2026-11-15 | Discovers aircraft from enabled local/Workshop mods and the user tree; refreshes AircraftSupported on every run while preserving the existing air wing, routes and base version; verified backup/restore and ownership-hash updates. | Windows selection-list patch; existing carrier required | [Source and package](../updates/v1.2.9/README.txt) |
+| [v1.3.1](#version-v1-3-1) — Single carrier class and repeatable installation | 2026-11-21 | Split five oversized static groups while retaining 385,026 triangles. Retired the separate 24-aircraft test class, kept four sisters and added repeat-install checks and recovery journal repair. | Earlier Windows release | [Release](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.3.1) |
+| [v1.3.2](#version-v1-3-2) — Bridge-window repair | 2026-11-21 | Repaired bridge-window texture coordinates and materials. Tower geometry, aircraft configuration and the night-lighting controller stayed unchanged. | Earlier Windows release | [Release](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.3.2) |
+| [v1.4.0](#version-v1-4-0) — R.A.T.S. Keel support | 2026-11-21 | Moved installer checks to official Keel. Retained the v1.3.2 model, controller, platform ID and four variants. | Stable Windows release | [Release](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.4.0) |
+| [v1.5.2](#version-v1-5-2) — R4 Setup 4 performance trial | 2026-12-12 | Based on local v1.5.1 R4 Setup 3. Grouped static lights and windows, skipped repeated writes on an idle deck and added local frame-time reports. | Local Windows trial | [Trial notes](../updates/v1.5.2/README.md) |
 
-
-
-## Latest Windows delivery relationship
+## Earlier Windows updates
 
 [v1.2.9 download](../builds/HMAS-Australis-v1.2.9-Modded-Aircraft-Selection-Fix-Windows11.zip) adds enabled mod aircraft to the selection list of an existing full local carrier. Enable the aircraft mods, exit the game, run Refresh, then restart with a new carrier. It is repeatable after adding more mods and retains the underlying carrier version label.
 
@@ -739,3 +738,39 @@ Discovers aircraft from enabled local/Workshop mods and the user tree; refreshes
 [Windows package](../builds/HMAS-Australis-v1.2.9-Modded-Aircraft-Selection-Fix-Windows11.zip) · [Source and instructions](../updates/v1.2.9/README.txt) · [Regression results](../updates/v1.2.9/TEST-RESULTS.json).
 
 Enable the desired aircraft mods in Mod Manager before refreshing. The source resolves saved enabled local and Workshop roots, reports disabled/unreadable entries and retains existing supported/embarked IDs. No flight-route, geometry or DLL changes are included. Patch state is separate from the preserved base carrier VERSION.
+
+<a id="version-v1-3-1"></a>
+
+### v1.3.1 — Single carrier class and repeatable installation
+
+[Release](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.3.1) · [Installation notes](../updates/v1.3.1/README.txt) · [Checks](../updates/v1.3.1/package/TEST-RESULTS.json)
+
+This build requires AnchorChain Workshop core 3380210757. 23 offline installer checks passed. The in-game retest confirmed one class. The bridge-window strip persisted.
+
+<a id="version-v1-3-2"></a>
+
+### v1.3.2 — Bridge-window repair
+
+[Release](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.3.2) · [Installation notes](../updates/v1.3.2/README.txt) · [Checks](../updates/v1.3.2/package/TEST-RESULTS.json)
+
+This build requires AnchorChain Workshop core 3380210757. 23 offline installer checks passed. The window repair still needs an in-game visual check.
+
+<a id="version-v1-4-0"></a>
+
+### v1.4.0 — R.A.T.S. Keel support
+
+[Release](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.4.0) · [Installation notes](../updates/v1.4.0/README.txt) · [Checks](../updates/v1.4.0/package/TEST-RESULTS.json)
+
+The installer checks the Keel compatibility library and can restore missing verified starter and takeover files using the installed copy. Keel binaries are supplied separately.
+
+This build requires official R.A.T.S. Keel and the compatible BepInEx installation specified in the release notes. 40 offline installer checks and a separate Keel compatibility-library check passed. Live game hooks and flight operations remain unverified.
+
+<a id="version-v1-5-2"></a>
+
+### v1.5.2 — R4 Setup 4 performance trial
+
+[Trial notes and offline results](../updates/v1.5.2/README.md)
+
+This entry documents a local build. The GitHub download remains v1.4.0. The baseline was local v1.5.1 R4 Setup 3. Setup 4 has no release tag.
+
+This build requires Sea Power 0.9.3-261116, Keel 0.9.0 and BepInEx 5.4.23.2. Offline model, controller, upgrade and restore checks passed. Synthetic timings cover controller work only. Windows installation, gameplay and in-game FPS remain unverified.

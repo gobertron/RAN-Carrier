@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-11-15",
+  "as_of": "2026-12-12",
   "timezone": "Australia/Sydney",
   "scope": "RAN / HMAS Australis, Sea Power carrier project",
-  "latest_documented_delivery": "v1.2.9",
-  "latest_tracked_implementation": "v0.8.5",
-  "tracked_implementation_branch": "feature/australis-2050-concept",
+  "latest_documented_delivery": "v1.5.2",
+  "latest_tracked_implementation": "v1.4.0",
+  "tracked_implementation_branch": "main",
   "archived_file_count": 297,
-  "version_count": 63,
+  "version_count": 67,
   "versions": [
     {
       "version": "v0.4.0",
@@ -2003,6 +2003,145 @@
         "builds/HMAS-Australis-v1.2.9-Modded-Aircraft-Selection-Fix-Windows11.zip"
       ],
       "verification": "Actual PowerShell fixture regressions passed; see TEST-RESULTS.json for exact runtimes; no live game pass claimed"
+    },
+    {
+      "version": "v1.3.1",
+      "title": "Single carrier class and repeatable installation",
+      "date": "2026-11-21",
+      "date_basis": "Documented date from the 21 November project history",
+      "summary": "Split five oversized static groups while retaining 385,026 triangles. Retired the separate 24-aircraft test class, kept four sisters and added repeat-install checks and recovery journal repair.",
+      "kind": "Earlier Windows release",
+      "evidence": [
+        "updates/v1.3.1/README.txt",
+        "updates/v1.3.1/package/TEST-RESULTS.json"
+      ],
+      "github_status": "GitHub release",
+      "github_sources": [
+        {
+          "path": "updates/v1.3.1/README.txt",
+          "branch": "main",
+          "url": "https://github.com/gobertron/RAN-Carrier/blob/main/updates/v1.3.1/README.txt"
+        },
+        {
+          "path": "updates/v1.3.1/package/TEST-RESULTS.json",
+          "branch": "main",
+          "url": "https://github.com/gobertron/RAN-Carrier/blob/main/updates/v1.3.1/package/TEST-RESULTS.json"
+        }
+      ],
+      "dependencies": [
+        "AnchorChain Workshop core 3380210757."
+      ],
+      "caveats": [
+        "The in-game retest confirmed one class. The bridge-window strip persisted."
+      ],
+      "archive_artifacts": [],
+      "github_artifacts": [],
+      "verification": "23 offline installer checks passed.",
+      "release_tag": "v1.3.1",
+      "release_url": "https://github.com/gobertron/RAN-Carrier/releases/tag/v1.3.1"
+    },
+    {
+      "version": "v1.3.2",
+      "title": "Bridge-window repair",
+      "date": "2026-11-21",
+      "date_basis": "Documented date from the 21 November project history",
+      "summary": "Repaired bridge-window texture coordinates and materials. Tower geometry, aircraft configuration and the night-lighting controller stayed unchanged.",
+      "kind": "Earlier Windows release",
+      "evidence": [
+        "updates/v1.3.2/README.txt",
+        "updates/v1.3.2/package/TEST-RESULTS.json"
+      ],
+      "github_status": "GitHub release",
+      "github_sources": [
+        {
+          "path": "updates/v1.3.2/README.txt",
+          "branch": "main",
+          "url": "https://github.com/gobertron/RAN-Carrier/blob/main/updates/v1.3.2/README.txt"
+        },
+        {
+          "path": "updates/v1.3.2/package/TEST-RESULTS.json",
+          "branch": "main",
+          "url": "https://github.com/gobertron/RAN-Carrier/blob/main/updates/v1.3.2/package/TEST-RESULTS.json"
+        }
+      ],
+      "dependencies": [
+        "AnchorChain Workshop core 3380210757."
+      ],
+      "caveats": [
+        "The window repair still needs an in-game visual check."
+      ],
+      "archive_artifacts": [],
+      "github_artifacts": [],
+      "verification": "23 offline installer checks passed.",
+      "release_tag": "v1.3.2",
+      "release_url": "https://github.com/gobertron/RAN-Carrier/releases/tag/v1.3.2"
+    },
+    {
+      "version": "v1.4.0",
+      "title": "R.A.T.S. Keel support",
+      "date": "2026-11-21",
+      "date_basis": "Documented date from the 21 November project history",
+      "summary": "Moved installer checks to official Keel. Retained the v1.3.2 model, controller, platform ID and four variants.",
+      "kind": "Stable Windows release",
+      "evidence": [
+        "updates/v1.4.0/README.txt",
+        "updates/v1.4.0/package/TEST-RESULTS.json"
+      ],
+      "github_status": "Latest stable GitHub release",
+      "github_sources": [
+        {
+          "path": "updates/v1.4.0/README.txt",
+          "branch": "main",
+          "url": "https://github.com/gobertron/RAN-Carrier/blob/main/updates/v1.4.0/README.txt"
+        },
+        {
+          "path": "updates/v1.4.0/package/TEST-RESULTS.json",
+          "branch": "main",
+          "url": "https://github.com/gobertron/RAN-Carrier/blob/main/updates/v1.4.0/package/TEST-RESULTS.json"
+        }
+      ],
+      "dependencies": [
+        "Official R.A.T.S. Keel and the compatible BepInEx installation specified in the release notes."
+      ],
+      "caveats": [
+        "Live game hooks and flight operations remain unverified."
+      ],
+      "archive_artifacts": [],
+      "github_artifacts": [],
+      "verification": "40 offline installer checks and a separate Keel compatibility-library check passed.",
+      "release_tag": "v1.4.0",
+      "release_url": "https://github.com/gobertron/RAN-Carrier/releases/tag/v1.4.0"
+    },
+    {
+      "version": "v1.5.2",
+      "title": "R4 Setup 4 performance trial",
+      "date": "2026-12-12",
+      "date_basis": "Trial build date in Australia/Sydney",
+      "summary": "Based on local v1.5.1 R4 Setup 3. Grouped static lights and windows, skipped repeated writes on an idle deck and added local frame-time reports.",
+      "kind": "Local Windows trial",
+      "evidence": [
+        "updates/v1.5.2/README.md"
+      ],
+      "github_status": "Trial notes only. No release tag or public installer.",
+      "github_sources": [
+        {
+          "path": "updates/v1.5.2/README.md",
+          "branch": "main",
+          "url": "https://github.com/gobertron/RAN-Carrier/blob/main/updates/v1.5.2/README.md"
+        }
+      ],
+      "dependencies": [
+        "Sea Power 0.9.3-261116, Keel 0.9.0 and BepInEx 5.4.23.2."
+      ],
+      "caveats": [
+        "Windows installation, gameplay and in-game FPS remain unverified."
+      ],
+      "archive_artifacts": [],
+      "github_artifacts": [],
+      "verification": "Offline model, controller, upgrade and restore checks passed. Synthetic timings cover controller work only.",
+      "release_tag": null,
+      "release_url": null,
+      "baseline": "v1.5.1 R4 Setup 3 (local)"
     }
   ],
   "unversioned_milestones": [
@@ -2397,5 +2536,21 @@
       }
     }
   ],
-  "latest_tracked_patch": "v1.2.9"
+  "latest_tracked_patch": "v1.2.9",
+  "original_audit": {
+    "as_of": "2026-11-15",
+    "latest_documented_delivery": "v1.2.9",
+    "latest_tracked_implementation": "v0.8.5",
+    "tracked_implementation_branch": "feature/australis-2050-concept",
+    "archived_file_count": 297,
+    "version_count": 63,
+    "latest_tracked_patch": "v1.2.9"
+  },
+  "latest_stable_release": "v1.4.0",
+  "release_tags": [
+    "v1.3.1",
+    "v1.3.2",
+    "v1.4.0"
+  ],
+  "latest_local_trial": "v1.5.2"
 }

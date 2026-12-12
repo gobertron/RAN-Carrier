@@ -1,26 +1,23 @@
-# RAN / HMAS Australis — Sea Power
+# Australis class for Sea Power
 
-**Latest stable update: v1.4.0** — R.A.T.S. Keel loader support, retaining the 99-aircraft carrier, window repair and reusable Windows installer.
+One fictional Royal Australian Navy carrier class in *Sea Power: Naval Combat in the Missile Age*.
 
-[Download Install-Australis.cmd](https://github.com/gobertron/RAN-Carrier/releases/latest/download/Install-Australis.cmd) · [Release v1.4.0](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.4.0) · [Source and installation notes](updates/v1.4.0/README.txt)
+**HMAS Australis (91) · HMAS Southern Cross (92) · HMAS Federation (93) · HMAS Commonwealth (94)**
 
-The separate 24-aircraft test class is retired; all four normal sister ships remain. Existing scenarios using the retired test ID need the normal Southern Cross selected again. The main platform ID is unchanged. Source geometry and 23 installer filesystem checks passed. Visual rendering, aviation and mechanisms still require a live Sea Power retest. Last user-confirmed full-carrier baseline was v1.2.0 with remaining issues. Detailed evidence accompanies the package.
-
-Alternate-history Royal Australian Navy aircraft carrier development for *Sea Power: Naval Combat in the Missile Age*.
-
-**[Complete Australis version-and-changes table](docs/AUSTRALIS_VERSION_HISTORY.md)** · [CSV](docs/AUSTRALIS_VERSION_HISTORY.csv) · [All saved artifacts](docs/AUSTRALIS_ARTIFACT_INDEX.md)
-
-**[Download v1.2.9 modded-aircraft selection fix](builds/HMAS-Australis-v1.2.9-Modded-Aircraft-Selection-Fix-Windows11.zip)** · [Install instructions](updates/v1.2.9/README.txt)
-
-Documentation reconciled **15 November 2026**. The record covers the early concepts, recovery builds, v0.8.x–v0.10.x evolution and Windows 11 packages through **v1.2.9**. Current operating-system target: **Windows 11**.
-
-| Record | Version / location | Meaning |
+| Build | Choose this for | Where to start |
 |---|---|---|
-| Latest documented delivery | [v1.2.9 — Modded Aircraft Selection Fix](builds/HMAS-Australis-v1.2.9-Modded-Aircraft-Selection-Fix-Windows11.zip) | Adds enabled local/Workshop aircraft to selection; repeatable patch for an existing full carrier. |
-| Complete carrier source archive | [v0.8.5 on the Australis development branch](https://github.com/gobertron/RAN-Carrier/tree/feature/australis-2050-concept) | Later full carrier builds are catalogued separately; the v1.2.9 selection patch source and package are included under updates/v1.2.9 and builds. |
-| Default branch | Original fleet concepts plus this history | The design files below remain historical proposals; the selection patch is separate from the full game model. |
+| **v1.4.0** · stable | The current release with R.A.T.S. Keel support | [Download the Windows launcher](https://github.com/gobertron/RAN-Carrier/releases/download/v1.4.0/Install-Australis.cmd) · [Release notes](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.4.0) |
+| **v1.5.2 R4 Setup 4** · performance trial | Testing frame drops as soon as a carrier enters a mission | [Trial notes and offline results](updates/v1.5.2/README.md) |
 
-## Recent Windows deliveries
+The trial groups static lights and windows, reduces repeated work on an idle flight deck and records frame times locally. The measured improvement applies to simulated controller updates. **In-game FPS still needs a live comparison.** The stable launcher continues to install v1.4.0.
+
+The four variants share `ran_cvn_australis_2030`. The retired 24-aircraft test class stays retired. Select the normal Southern Cross in older missions that used the test ID. The configured hangar capacity is 99. Launch and recovery depend on the selected aircraft and game conditions.
+
+[Version history](docs/AUSTRALIS_VERSION_HISTORY.md) · [CSV](docs/AUSTRALIS_VERSION_HISTORY.csv) · [JSON](docs/australis-version-history.json) · [November archive index](docs/AUSTRALIS_ARTIFACT_INDEX.md) · [v1.4.0 installation notes](updates/v1.4.0/README.txt)
+
+## Earlier Windows deliveries
+
+These entries cover the earlier development packages through 15 November 2026. The [v1.2.9 selection patch](builds/HMAS-Australis-v1.2.9-Modded-Aircraft-Selection-Fix-Windows11.zip) requires an existing carrier. See the [original instructions](updates/v1.2.9/README.txt). The older [v0.8.5 development branch](https://github.com/gobertron/RAN-Carrier/tree/feature/australis-2050-concept) remains available.
 
 | Version | What changed | Package scope |
 |---|---|---|
