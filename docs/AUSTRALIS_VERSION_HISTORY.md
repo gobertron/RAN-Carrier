@@ -1,9 +1,9 @@
 # RAN / HMAS Australis — development version history
 
-**Updated 12 December 2026 · Australia/Sydney**
+**Updated 14 December 2026 · Australia/Sydney**
 
 - **Stable release** — [v1.4.0](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.4.0) uses R.A.T.S. Keel. The stable launcher continues to select this version.
-- **Local trial** — [v1.5.2 R4 Setup 4](../updates/v1.5.2/README.md) targets the slowdown when an Australis carrier enters a mission. The trial has no release tag. Windows installation and in-game FPS remain unverified.
+- **Local trial** — [v1.5.20 R5 Setup 22](../updates/v1.5.20/README.md) covers the 2020s and 2030s Seadragon fits. The trial has no release tag. Live performance results are pending.
 
 ## Original audit
 
@@ -93,6 +93,7 @@ Dates are the release-note date where stated, otherwise the earliest saved artif
 | [v1.3.2](#version-v1-3-2) — Bridge-window repair | 2026-11-21 | Repaired bridge-window texture coordinates and materials. Tower geometry, aircraft configuration and the night-lighting controller stayed unchanged. | Earlier Windows release | [Release](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.3.2) |
 | [v1.4.0](#version-v1-4-0) — R.A.T.S. Keel support | 2026-11-21 | Moved installer checks to official Keel. Retained the v1.3.2 model, controller, platform ID and four variants. | Stable Windows release | [Release](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.4.0) |
 | [v1.5.2](#version-v1-5-2) — R4 Setup 4 performance trial | 2026-12-12 | Based on local v1.5.1 R4 Setup 3. Grouped static lights and windows, skipped repeated writes on an idle deck and added local frame-time reports. | Local Windows trial | [Trial notes](../updates/v1.5.2/README.md) |
+| [v1.5.20](#version-v1-5-20) — R5 Setup 22 Seadragon performance trial | 2026-12-13 | Setup 22 loads the 2020s or 2030s Seadragon fit with a smaller carrier model, lighter textures and a choice of two camera quality settings. | Local Windows trial | [Trial notes](../updates/v1.5.20/README.md) |
 
 ## Earlier Windows updates
 
@@ -774,3 +775,13 @@ This build requires official R.A.T.S. Keel and the compatible BepInEx installati
 This entry documents a local build. The GitHub download remains v1.4.0. The baseline was local v1.5.1 R4 Setup 3. Setup 4 has no release tag.
 
 This build requires Sea Power 0.9.3-261116, Keel 0.9.0 and BepInEx 5.4.23.2. Offline model, controller, upgrade and restore checks passed. Synthetic timings cover controller work only. Windows installation, gameplay and in-game FPS remain unverified.
+
+<a id="version-v1-5-20"></a>
+
+### v1.5.20 — R5 Setup 22 Seadragon performance trial
+
+[Trial notes and offline results](../updates/v1.5.20/README.md) · [Seadragon](https://seapower.gobertron.com/seadragon.html)
+
+Setup 22 compares both Seadragon fits with local v1.5.19 R5 Setup 21. Each model and its textures now take about 55 MB on disk. The stable download remains [v1.4.0](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.4.0).
+
+This trial targets Sea Power 0.9.3-261116, Keel 0.9.0 and BepInEx 5.4.23.2. Offline checks covered both models, controller updates, fit changes, upgrade and restore. Timings cover the simulated flight deck controller only. Native Windows installation, gameplay, mission load times and in-game FPS remain unverified.

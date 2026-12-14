@@ -7,9 +7,9 @@ One fictional Royal Australian Navy carrier class in *Sea Power: Naval Combat in
 | Build | Choose this for | Where to start |
 |---|---|---|
 | **v1.4.0** · stable | The current release with R.A.T.S. Keel support | [Download the Windows launcher](https://github.com/gobertron/RAN-Carrier/releases/download/v1.4.0/Install-Australis.cmd) · [Release notes](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.4.0) |
-| **v1.5.2 R4 Setup 4** · performance trial | Testing frame drops as soon as a carrier enters a mission | [Trial notes and offline results](updates/v1.5.2/README.md) |
+| **v1.5.20 R5 Setup 22** · local trial | Comparing the 2020s and 2030s Seadragon fits | [Trial notes and offline results](updates/v1.5.20/README.md) · [Seadragon](https://seapower.gobertron.com/seadragon.html) |
 
-The trial groups static lights and windows, reduces repeated work on an idle flight deck and records frame times locally. The measured improvement applies to simulated controller updates. **In-game FPS still needs a live comparison.** The stable launcher continues to install v1.4.0.
+Setup 22 reduces each fit’s model and texture files from about 104 MB to 55 MB. The close-up geometry stays the same. The flight deck controller took less time in simulated tests. **In-game FPS and mission load times still need a live comparison.** The public launcher continues to install v1.4.0.
 
 The four variants share `ran_cvn_australis_2030`. The retired 24-aircraft test class stays retired. Select the normal Southern Cross in older missions that used the test ID. The configured hangar capacity is 99. Launch and recovery depend on the selected aircraft and game conditions.
 
