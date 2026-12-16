@@ -1,9 +1,9 @@
 # RAN / HMAS Australis — development version history
 
-**Updated 14 December 2026 · Australia/Sydney**
+**Updated 16 December 2026 · Australia/Sydney**
 
 - **Stable release** — [v1.4.0](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.4.0) uses R.A.T.S. Keel. The stable launcher continues to select this version.
-- **Local trial** — [v1.5.20 R5 Setup 22](../updates/v1.5.20/README.md) covers the 2020s and 2030s Seadragon fits. The trial has no release tag. Live performance results are pending.
+- **Private trial** — [v1.5.28 Setup 32](../updates/v1.5.28/README.md) installs both series of the Australis class without scanning aircraft mods. Native Windows and in-game checks are pending.
 
 ## Original audit
 
@@ -94,6 +94,7 @@ Dates are the release-note date where stated, otherwise the earliest saved artif
 | [v1.4.0](#version-v1-4-0) — R.A.T.S. Keel support | 2026-11-21 | Moved installer checks to official Keel. Retained the v1.3.2 model, controller, platform ID and four variants. | Stable Windows release | [Release](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.4.0) |
 | [v1.5.2](#version-v1-5-2) — R4 Setup 4 performance trial | 2026-12-12 | Based on local v1.5.1 R4 Setup 3. Grouped static lights and windows, skipped repeated writes on an idle deck and added local frame-time reports. | Local Windows trial | [Trial notes](../updates/v1.5.2/README.md) |
 | [v1.5.20](#version-v1-5-20) — R5 Setup 22 Seadragon performance trial | 2026-12-13 | Setup 22 loads the 2020s or 2030s Seadragon fit with a smaller carrier model, lighter textures and a choice of two camera quality settings. | Local Windows trial | [Trial notes](../updates/v1.5.20/README.md) |
+| [v1.5.28](#version-v1-5-28) — Setup 32 ship-only trial | 2026-12-16 | Setup 32 installs both carrier series in one Australis folder. It leaves aircraft, other mods and load order unchanged. | Local Windows trial | [Trial notes](../updates/v1.5.28/README.md) |
 
 ## Earlier Windows updates
 
@@ -785,3 +786,13 @@ This build requires Sea Power 0.9.3-261116, Keel 0.9.0 and BepInEx 5.4.23.2. Off
 Setup 22 compares both Seadragon fits with local v1.5.19 R5 Setup 21. Each model and its textures now take about 55 MB on disk. The stable download remains [v1.4.0](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.4.0).
 
 This trial targets Sea Power 0.9.3-261116, Keel 0.9.0 and BepInEx 5.4.23.2. Offline checks covered both models, controller updates, fit changes, upgrade and restore. Timings cover the simulated flight deck controller only. Native Windows installation, gameplay, mission load times and in-game FPS remain unverified.
+
+<a id="version-v1-5-28"></a>
+
+### v1.5.28 — Setup 32 ship-only trial
+
+[Trial notes, checks and file hashes](../updates/v1.5.28/README.md) · [Carrier profile](https://seapower.gobertron.com/australis.html)
+
+Setup 32 retains Setup 31’s models and ship configuration. The installer now writes only the Australis mod folder in StreamingAssets and backs up the previous carrier separately. Mission years 2020–2029 select Early and 2030–2055 select Mid. Choose aircraft in the Mission Editor.
+
+This private trial targets Sea Power 0.9.3-261116, R.A.T.S. Keel 0.9.0 and BepInEx 5. Offline checks under Mono covered installation, repeat installation, backup, restore and isolation from other mods. Native Windows installation, in-game visibility, flight operations and FPS remain unverified.

@@ -1,19 +1,19 @@
 # Australis class for Sea Power
 
-One fictional Royal Australian Navy carrier class in *Sea Power: Naval Combat in the Missile Age*.
+The [Australis class](https://seapower.gobertron.com/australis.html) is a fictional Royal Australian Navy carrier class in *Sea Power: Naval Combat in the Missile Age*.
 
 **HMAS Australis (91) · HMAS Southern Cross (92) · HMAS Federation (93) · HMAS Commonwealth (94)**
 
 | Build | Choose this for | Where to start |
 |---|---|---|
 | **v1.4.0** · stable | The current release with R.A.T.S. Keel support | [Download the Windows launcher](https://github.com/gobertron/RAN-Carrier/releases/download/v1.4.0/Install-Australis.cmd) · [Release notes](https://github.com/gobertron/RAN-Carrier/releases/tag/v1.4.0) |
-| **v1.5.20 R5 Setup 22** · local trial | Comparing the 2020s and 2030s Seadragon fits | [Trial notes and offline results](updates/v1.5.20/README.md) · [Seadragon](https://seapower.gobertron.com/seadragon.html) |
+| **v1.5.28 Setup 32** · private trial | Installing just the carrier, with both series included | [Ship-only trial notes and checks](updates/v1.5.28/README.md) |
 
-Setup 22 reduces each fit’s model and texture files from about 104 MB to 55 MB. The close-up geometry stays the same. The flight deck controller took less time in simulated tests. **In-game FPS and mission load times still need a live comparison.** The public launcher continues to install v1.4.0.
+**Setup 32** installs all four ships together. The mission year selects Early (2020–2029) or Mid (2030–2055). Choose your air group in the Mission Editor. Setup leaves other mods, aircraft and load order alone. The public launcher still installs **v1.4.0**.
 
 The four variants share `ran_cvn_australis_2030`. The retired 24-aircraft test class stays retired. Select the normal Southern Cross in older missions that used the test ID. The configured hangar capacity is 99. Launch and recovery depend on the selected aircraft and game conditions.
 
-[Version history](docs/AUSTRALIS_VERSION_HISTORY.md) · [CSV](docs/AUSTRALIS_VERSION_HISTORY.csv) · [JSON](docs/australis-version-history.json) · [November archive index](docs/AUSTRALIS_ARTIFACT_INDEX.md) · [v1.4.0 installation notes](updates/v1.4.0/README.txt)
+[Previous Setup 22 trial](updates/v1.5.20/README.md) · [Seadragon](https://seapower.gobertron.com/seadragon.html) · [Version history](docs/AUSTRALIS_VERSION_HISTORY.md) · [CSV](docs/AUSTRALIS_VERSION_HISTORY.csv) · [JSON](docs/australis-version-history.json) · [November archive index](docs/AUSTRALIS_ARTIFACT_INDEX.md) · [v1.4.0 installation notes](updates/v1.4.0/README.txt)
 
 ## Earlier Windows deliveries
 

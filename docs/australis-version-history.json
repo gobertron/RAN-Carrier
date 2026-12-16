@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-16",
   "timezone": "Australia/Sydney",
   "scope": "RAN / HMAS Australis, Sea Power carrier project",
-  "latest_documented_delivery": "v1.5.20",
+  "latest_documented_delivery": "v1.5.28",
   "latest_tracked_implementation": "v1.4.0",
   "tracked_implementation_branch": "main",
   "archived_file_count": 297,
-  "version_count": 68,
+  "version_count": 69,
   "versions": [
     {
       "version": "v0.4.0",
@@ -2173,6 +2173,37 @@
       "release_tag": null,
       "release_url": null,
       "baseline": "v1.5.19 R5 Setup 21 (local)"
+    },
+    {
+      "version": "v1.5.28",
+      "title": "Setup 32 ship-only trial",
+      "date": "2026-12-16",
+      "date_basis": "Trial build date in Australia/Sydney",
+      "summary": "Setup 32 installs both carrier series in one Australis folder. It leaves aircraft, other mods and load order unchanged.",
+      "kind": "Local Windows trial",
+      "evidence": [
+        "updates/v1.5.28/README.md"
+      ],
+      "github_status": "Trial notes only. No release tag or public installer.",
+      "github_sources": [
+        {
+          "path": "updates/v1.5.28/README.md",
+          "branch": "main",
+          "url": "https://github.com/gobertron/RAN-Carrier/blob/main/updates/v1.5.28/README.md"
+        }
+      ],
+      "dependencies": [
+        "Sea Power 0.9.3-261116, official R.A.T.S. Keel 0.9.0 and BepInEx 5."
+      ],
+      "caveats": [
+        "Native Windows installation, in-game visibility, flight operations and FPS remain unverified."
+      ],
+      "archive_artifacts": [],
+      "github_artifacts": [],
+      "verification": "Offline checks under Mono covered installation, repeat installation, backup, restore and isolation from other mods. The EXE and ZIP contain the same 178 mod files.",
+      "release_tag": null,
+      "release_url": null,
+      "baseline": "v1.5.28 Setup 31 (local)"
     }
   ],
   "unversioned_milestones": [
@@ -2583,5 +2614,5 @@
     "v1.3.2",
     "v1.4.0"
   ],
-  "latest_local_trial": "v1.5.20"
+  "latest_local_trial": "v1.5.28"
 }
